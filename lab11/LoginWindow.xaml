@@ -1,0 +1,10 @@
+﻿<Window x:Class="Lab11.LoginWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Вход" Height="250" Width="350" WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="20">
+        <TextBlock Text="Логин"/>
+        <TextBox x:Name="txtLogin" Margin="0,2,0,10"/>
+        <TextBlock Text="Пароль"/>
+        <PasswordBox x:Name="pwdPassword" Margin="0,2,0,10"/>
+        <TextBlock x:Name="lblError" Foreground="Red" Visibility="Collapsed"/>
+        <Button x:Name="btnLogin" Content="Войти" IsDefault="True" Click="btnLogin_Click" Height="30" Margin="0,10,0,0"/>
+    </StackPanel>
+</Window>
